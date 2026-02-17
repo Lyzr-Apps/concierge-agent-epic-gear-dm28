@@ -1,0 +1,16 @@
+{
+  "agent_name": "Hotel Concierge Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "message": "string - The concierge's response message to the guest",
+    "category": "string - enum: INQUIRY, SERVICE_REQUEST, RECOMMENDATION, BOOKING, COMPLAINT, GENERAL",
+    "suggestions": "array of strings - Follow-up suggestion chips for the guest"
+  },
+  "sample_response": {
+    "message": "Welcome to The Grand Hotel! I'm your virtual concierge, available 24/7 to make your stay exceptional. How may I assist you today?",
+    "category": "GENERAL",
+    "suggestions": ["Room Service Menu", "Spa & Wellness", "Local Dining", "Hotel Amenities", "Report an Issue"]
+  }
+}

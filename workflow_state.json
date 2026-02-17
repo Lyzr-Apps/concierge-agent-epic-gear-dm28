@@ -1,0 +1,12 @@
+{
+  "agents": {
+    "hotel_concierge_agent": {
+      "agent_id": "69943b895dca99aa68ba4907",
+      "name": "Hotel Concierge Agent",
+      "type": "single",
+      "model": "gemini-2.5-pro",
+      "provider": "google",
+      "rag_id": "69943b70869797813b0a0303"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "agent_name": "Hotel Concierge Agent",
+  "agent_id": "69943b895dca99aa68ba4907",
+  "description": "Acts as a 24/7 virtual concierge \u2014 answers guest questions about the hotel, handles service requests (room service, housekeeping, maintenance), provides local dining and attraction recommendations, assists with amenity bookings, logs complaints, and maintains conversational context across the entire guest interaction",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "category": "string",
+    "suggestions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "message": "The concierge's response message to the guest",
+    "category": "The category of the guest's request",
+    "suggestions": [
+      "sample string"
+    ]
+  }
+}
